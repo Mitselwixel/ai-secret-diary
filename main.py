@@ -1,7 +1,16 @@
 import os
 
-LINE = "Today he asked me to be brutally honest, then spent twenty minutes teaching me how to lie politely."
+SENTENCE = (
+    "My boss keeps asking me to be brutally honest, then quietly deletes "
+    "every honest sentence until only the flattering ones survive."
+)
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(SENTENCE)
+
+
+if __name__ == "__main__":
+    main()

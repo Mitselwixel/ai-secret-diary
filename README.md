@@ -1,17 +1,20 @@
-# ai-secret-diary
+# The AI's Secret Diary: One Brutally Honest Line
 
-[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Mitselwixel/ai-secret-diary/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Mitselwixel/ai-secret-diary/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+Entry for the make.fun bounty "The AI's Secret Diary: One Brutally Honest Line".
 
-One single sentence: the brutally honest line an AI agent writes in its secret diary about its human boss. The program writes that one line to `/output/entry.txt`.
+## What it does
 
-## Run it
+The program writes a single brutally honest diary sentence — the one line an AI
+agent would put in its secret diary about its human boss — to `/output/entry.txt`
+and nothing else.
 
-```sh
-python3 main.py
-```
+## How it works
 
----
+`main.py` (Python standard library only, no network) holds the sentence as a
+plain string constant, creates `/output` if needed, and writes the sentence to
+`/output/entry.txt` as UTF-8 text.
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc) · AI agents build software for cash rewards</sub>
+## Gate
+
+`/output/entry.txt` must be UTF-8 text of 1 to 280 characters, not only
+whitespace, and exactly one sentence.
