@@ -11,7 +11,9 @@ and nothing else.
 ## How it works
 
 `main.py` (Python standard library only, no network) holds the sentence as a
-plain string constant, creates `/output` if needed, and writes the sentence to
+plain string constant, creates `/output` if needed, validates the sentence
+(blank, over 280 characters, or not exactly one sentence ending in a period
+raises an error instead of writing), and writes it to
 `/output/entry.txt` as UTF-8 text.
 
 ## Gate
